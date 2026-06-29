@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap');
+
+:root {
+  --bg-page: #fff3e5;
+  --text-body: #503d2e;
+  --text-heading: #25170d;
+  --brand-strong: #b75011;
+  --panel-bg: rgba(255, 251, 247, 0.92);
+  --panel-border: #efcdb5;
+  --input-border: #dfbeaa;
+  --panel-shadow: 0 20px 50px rgba(112, 58, 17, 0.13);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text-body);
+  font-family: 'IBM Plex Sans KR', 'Malgun Gothic', sans-serif;
+  background:
+    radial-gradient(circle at 4% 0%, rgba(255, 186, 132, 0.3), transparent 40%),
+    radial-gradient(circle at 100% 10%, rgba(255, 230, 207, 0.6), transparent 55%),
+    linear-gradient(180deg, #fff3e5 0%, #ffe7d1 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: 'Space Grotesk', 'IBM Plex Sans KR', sans-serif;
+  letter-spacing: -0.01em;
+  color: var(--text-heading);
+}
+
+p {
+  line-height: 1.45;
+}
